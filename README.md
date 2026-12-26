@@ -40,4 +40,5 @@ Contributions are always welcome!
 - [Varsity Tutors TOEIC](https://www.varsitytutors.com/practice/subjects/toeic/practice) - Diagnostic and full practice tests.
 - [CAKAP TOEIC Simulation](https://cakap.com/en/simulation-test/toeic/) - Free full online TOEIC simulation test.
 - [ETS Global TOEIC Level Projector](https://www.etsglobal.org/cm/en/practice-test/toeic-level-projector) - Free 15-min official Listening level test with real questions.
+- [English L&R: Score Drill](https://aovill.com/apps/english-lr-score-drill/) - iOS and Android app with TOEIC-style Part 1-7 questions at four target-score levels; the up-to-400 level (500 questions) is free, higher levels and the 200-question mock test are paid.
 - [English Exam Essentials Full Tests](https://www.youtube.com/@englishexamessentials) - Multiple full Listening & Reading mock tests
